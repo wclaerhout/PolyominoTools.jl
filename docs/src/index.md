@@ -36,10 +36,22 @@ attachments(L, poly"#"; symmetry = :full)  # the tetrominoes that contain L
 
 ## Installation
 
+PolyominoTools.jl is registered in the General registry. In the Julia REPL, press `]`
+to enter package mode and run
+
+```
+pkg> add PolyominoTools
+```
+
+or, equivalently,
+
 ```julia
 using Pkg
-Pkg.add(url = "https://github.com/wclaerhout/PolyominoTools.jl")
+Pkg.add("PolyominoTools")
 ```
+
+It needs Julia 1.10 or newer. For plotting, also add a Makie backend such as
+CairoMakie.
 
 ## Related packages
 
