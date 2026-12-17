@@ -33,6 +33,10 @@ jobs:
       - uses: julia-actions/cache@v2
       - uses: julia-actions/julia-buildpkg@v1
       - uses: julia-actions/julia-runtest@v1
+        with:
+          # CompatHelper PRs force the newest compatible versions; JET's newest release
+          # needs a newer Julia than 1.10, so force them only on the latest Julia.
+          force_latest_compatible_version: ${{ matrix.version == '1' && 'auto' || 'false' }}
 
   docs:
     name: Documentation
