@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "PolyominoTools.jl"
+type: software
+authors:
+  - given-names: Ward
+    family-names: Claerhout
+    orcid: "https://orcid.org/0009-0004-1341-973X"
+    affiliation: "Ghent University"
+repository-code: "https://github.com/wclaerhout/PolyominoTools.jl"
+license: MIT
+keywords: [polyominoes, julia, combinatorics]
