@@ -85,6 +85,23 @@ and minimal line covers. PolyominoTools.jl does none of that. It is a general co
 shapes themselves: representation, symmetry, exhaustive enumeration, splitting and
 joining.
 
+## Citation
+
+If you use PolyominoTools.jl in your work, please cite it:
+
+```bibtex
+@software{claerhout_polyominotools,
+  author  = {Claerhout, Ward},
+  title   = {{PolyominoTools.jl}},
+  url     = {https://github.com/wclaerhout/PolyominoTools.jl},
+  version = {0.2.1},
+  year    = {2026}
+}
+```
+
+Please give the version you used. The same metadata is in [`CITATION.cff`](CITATION.cff),
+which GitHub's "Cite this repository" button exports as APA or BibTeX.
+
 ## Use of AI
 
 This code was written with the help of generative AI. The author has reviewed all of
